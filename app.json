@@ -1,0 +1,13 @@
+{
+ "version": 1,
+ "series": {
+  "id": "mathematics-resit",
+  "subject": "CSEC Mathematics",
+  "student": "Kezia St. Rose",
+  "goal": "A pass (Grade III or better) in CSEC Mathematics in January 2027, aiming for Grade II",
+  "cover": "https://csecgym.github.io/kezia.csec.2027.mathematics/assets/cover.jpg",
+  "series_playlist": null,
+  "course_playlist": "https://www.youtube.com/playlist?list=PLUVKbsZosp2Q"
+ },
+ "episodes": []
+}
