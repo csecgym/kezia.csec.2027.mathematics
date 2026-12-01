@@ -6,8 +6,90 @@
   "student": "Kezia St. Rose",
   "goal": "A pass (Grade III or better) in CSEC Mathematics in January 2027, aiming for Grade II",
   "cover": "https://csecgym.github.io/kezia.csec.2027.mathematics/assets/cover.jpg",
-  "series_playlist": null,
+  "series_playlist": "https://www.youtube.com/playlist?list=PLVyw6-PhoiQE",
   "course_playlist": "https://www.youtube.com/playlist?list=PLUVKbsZosp2Q"
  },
- "episodes": []
+ "episodes": [
+  {
+   "n": 1,
+   "week": 1,
+   "session": 1,
+   "date": "Mon 30 Nov 2026",
+   "title": "The Redo, Marked",
+   "summary": "Meet Kezia St. Rose from Vieux Fort, Saint Lucia. She got a Grade IV in May 2026 and re-sits CSEC Mathematics in January 2027. She redid the May-June 2026 papers under exam time, and Miss Morrison marks them with her: with her SBA she is already at the pass line.",
+   "video_id": "GtT4EzSKVOI",
+   "question_sheet": "https://csecgym.github.io/kezia.csec.2027.mathematics/sheets/ep-01-question-sheet.pdf",
+   "answers": "https://csecgym.github.io/kezia.csec.2027.mathematics/sheets/ep-01-answers.pdf",
+   "corrections": "https://csecgym.github.io/kezia.csec.2027.mathematics/sheets/ep-01-corrections.pdf",
+   "lessons": [],
+   "homework": [
+    "Watch Lesson 25 (Factorising Quadratics) before Wednesday.",
+    "Each day: three quadratics, factorised or by the formula.",
+    "Write your 'marks banked' list: every mark on these pages you earned."
+   ]
+  },
+  {
+   "n": 2,
+   "week": 1,
+   "session": 2,
+   "date": "Wed 2 Dec 2026",
+   "title": "The Diagnosis and the Plan",
+   "summary": "Kezia's skill profile from the redo, five weaknesses each with evidence and clear steps, two habits, her strengths, and a six-week plan to Paper 02 on 11 January.",
+   "video_id": "Ky9P_lAvTq0",
+   "question_sheet": null,
+   "answers": null,
+   "corrections": null,
+   "lessons": [
+    {
+     "n": 25,
+     "title": "Factorising Quadratics and Changing the Subject",
+     "video_id": "LGgN0Dso6To",
+     "why": "For algebra: quadratics: Expand two brackets with every term, then gather like terms."
+    }
+   ],
+   "homework": []
+  },
+  {
+   "n": 3,
+   "week": 1,
+   "session": 3,
+   "date": "Fri 4 Dec 2026",
+   "title": "Quadratics That Behave",
+   "summary": "Quadratics that behave: expanding with the box, factorising, solving, and the formula for the question that beat Kezia in May, 2x² + 13x − 85 = 0.",
+   "video_id": "qa4gjQG49ns",
+   "question_sheet": null,
+   "answers": null,
+   "corrections": null,
+   "lessons": [
+    {
+     "n": 27,
+     "title": "Quadratic Equations",
+     "video_id": "gunoKaPBnhc",
+     "why": "For algebra: quadratics: Expand two brackets with every term, then gather like terms."
+    }
+   ],
+   "homework": []
+  },
+  {
+   "n": 4,
+   "week": 1,
+   "session": 4,
+   "date": "Sat 5 Dec 2026",
+   "title": "Time Is Marks",
+   "summary": "Time is marks: a minute plan for Paper 02, the 20-minute rule, three passes for Paper 01 (online in January), two of the items Kezia rushed, and the quickest marks in question 10.",
+   "video_id": "644x-ysC0wY",
+   "question_sheet": null,
+   "answers": null,
+   "corrections": null,
+   "lessons": [
+    {
+     "n": 39,
+     "title": "Matrices",
+     "video_id": "9R8lv8D24eE",
+     "why": "For vectors and matrices: Matrix multiplication: row into column, one entry at a time."
+    }
+   ],
+   "homework": []
+  }
+ ]
 }
