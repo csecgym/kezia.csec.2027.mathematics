@@ -4,7 +4,7 @@ Kezia St. Rose, 17, lives in Vieux Fort, in the south of Saint Lucia, with her m
 
 She is tutored by Miss Morrison, four times a week, from 30 November 2026 to 9 January 2027.
 
-- Study site, with progress: https://csecgym.github.io/kezia.csec.2027.mathematics/
+- Study site, with progress: https://csecgym.com/study/kezia/ (this repository holds its PDFs, pictures and app.json; the old github.io pages redirect there)
 - The series on YouTube: https://www.youtube.com/playlist?list=PLVyw6-PhoiQE
 - The complete course on YouTube: https://www.youtube.com/playlist?list=PLUVKbsZosp2Q
 - The plan: [plan.md](plan.md)
